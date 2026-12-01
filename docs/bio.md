@@ -8,11 +8,11 @@ template: bio.html
 
 ![Oleh Shynkarenko](assets/images/oleh.png)
 
-- [Google Scholar](https://scholar.google.com/citations?hl=en&user=1yCMKj4AAAAJ) — 216 citations, h-index 7, i10-index 5 *(November 2026)*
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=1yCMKj4AAAAJ) — 218 citations, h-index 7, i10-index 5 *(December 2026)*
 
 - [ORCID](https://orcid.org/0009-0001-1690-8967)
 
-- [Academia](https://medbiotech.academia.edu/OlehShynkarenko)
+- [Academia](https://medbiotech.academia.edu/OlehShynkarenko) — 12 citations, 1.6k paper views *(December 2026)*
 
 - [Research Gate](https://www.researchgate.net/profile/Oleh-Shynkarenko)
 
