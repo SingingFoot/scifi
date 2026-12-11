@@ -36,6 +36,17 @@ A collection of essays spanning metamodernism, film criticism, philosophy of sci
 
     [:octicons-arrow-right-24: Read essay](faces-of-war.md)
 
+-   **[Kids in Ukrainian Movies](kids-in-ukrainian-movies.md)**
+
+    ---
+
+    <span class="article-tag">Film Criticism</span>
+    <span class="article-tag">Ukrainian Cinema</span>
+
+    How Ukrainian films about children travelled from Soviet pathos to the pursuit of authenticity: from the passive Pioneer prodigies of the 1930s and the Party-supervised moral choices of the 1950s, through 1970s disillusionment and 1990s "chernukha", to *Stop-Zemlia*, *Forever-Forever* and the YouTube series *Drop*, made by teenagers themselves.
+
+    [:octicons-arrow-right-24: Read essay](kids-in-ukrainian-movies.md)
+
 -   **[From Counting Angels to Counting Likes](struggle-for-reality.md)**
 
     ---
