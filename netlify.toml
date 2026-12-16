@@ -1,0 +1,9 @@
+# Netlify builds the site automatically on every push to GitHub.
+# No need to run `mkdocs build` locally or commit the site/ folder.
+
+[build]
+  command = "pip install -r requirements-site.txt && mkdocs build"
+  publish = "site"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
