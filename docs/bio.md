@@ -8,7 +8,7 @@ template: bio.html
 
 ![Oleh Shynkarenko](assets/images/oleh.png)
 
-- [Google Scholar](https://scholar.google.com/citations?hl=en&user=1yCMKj4AAAAJ) — 28 citations of my own articles (h-index 3); 227 citations in total, counting my articles and 36 works by other authors that cite or mention me (h-index 7) *(December 2026)*
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=1yCMKj4AAAAJ) — 49 works by other authors cite or mention me; h-index of my own articles: 3 *(December 2026)*
 
 - [ORCID](https://orcid.org/0009-0001-1690-8967)
 
