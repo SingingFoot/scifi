@@ -124,6 +124,19 @@
       border-bottom: 1px solid rgba(255,255,255,.04);
     }
     .bp-cite-tbl tr:last-child td { border-bottom: 0 }
+    .bp-cite-tbl th { white-space: nowrap }
+    .bp-cite-tbl .grp th { border-bottom: 0; padding-bottom: .3rem; color: var(--c-text) }
+    .bp-cite-tbl .grp th.all { padding-left: 1.4rem }
+    .bp-cite-tbl .grp th.all span { display: block; text-align: center; padding-bottom: .3rem; border-bottom: 1px solid var(--c-border) }
+    .bp-cite-tbl tr:not(.grp) th { font-weight: 400; letter-spacing: .04em; text-transform: none }
+    .bp-cite-tbl .grp th { vertical-align: top }
+    @media (max-width: 560px) {
+      .bp-cite-tbl .grp th { font-size: .6rem; letter-spacing: 0; text-transform: none }
+      .bp-cite-tbl .grp th.all { padding-left: .8rem }
+      .bp-cite-tbl tr:not(.grp) th { font-size: .54rem; letter-spacing: 0 }
+      .bp-cite-tbl td { font-size: .74rem }
+      .bp-cite-tbl td.n { width: auto }
+    }
     .bp-cite-tbl td:first-child { color: var(--c-muted); white-space: nowrap }
     .bp-cite-tbl td.n {
       text-align: right; font-weight: 600; font-variant-numeric: tabular-nums;
@@ -307,17 +320,22 @@
 
             <table class="bp-cite-tbl">
               <thead>
+                <tr class="grp">
+                  <th></th>
+                  <th class="own" data-en="My articles" data-ua="Мої статті">My articles</th>
+                  <th class="all" colspan="2"><span data-en="Whole profile" data-ua="Увесь профіль">Whole profile</span></th>
+                </tr>
                 <tr>
                   <th></th>
-                  <th data-en="My articles" data-ua="Мої статті">My articles</th>
-                  <th data-en="Whole profile" data-ua="Увесь профіль">Whole profile</th>
-                  <th data-en="Profile since 2021" data-ua="Профіль з 2021">Profile since 2021</th>
+                  <th class="own" data-en="All time" data-ua="Усього">All time</th>
+                  <th data-en="All time" data-ua="Усього">All time</th>
+                  <th data-en="Since 2021" data-ua="З 2021">Since 2021</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td data-en="Citations" data-ua="Цитувань">Citations</td><td class="n">28</td><td class="n">227</td><td class="n dim">147</td></tr>
-                <tr><td>h-index</td><td class="n">3</td><td class="n">7</td><td class="n dim">5</td></tr>
-                <tr><td>i10-index</td><td class="n">0</td><td class="n">5</td><td class="n dim">3</td></tr>
+                <tr><td data-en="Citations" data-ua="Цитувань">Citations</td><td class="n own">28</td><td class="n">227</td><td class="n dim">147</td></tr>
+                <tr><td>h-index</td><td class="n own">3</td><td class="n">7</td><td class="n dim">5</td></tr>
+                <tr><td>i10-index</td><td class="n own">0</td><td class="n">5</td><td class="n dim">3</td></tr>
               </tbody>
             </table>
 
