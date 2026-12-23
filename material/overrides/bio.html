@@ -116,7 +116,7 @@
     .bp-cite-tbl th {
       font-size: .66rem; font-weight: 600; text-transform: uppercase;
       letter-spacing: .08em; color: var(--c-muted);
-      text-align: right; padding: 0 0 .4rem; border-bottom: 1px solid var(--c-border);
+      text-align: right; vertical-align: bottom; padding: 0 0 .4rem .5rem; border-bottom: 1px solid var(--c-border);
     }
     .bp-cite-tbl th:first-child { text-align: left }
     .bp-cite-tbl td {
@@ -124,10 +124,10 @@
       border-bottom: 1px solid rgba(255,255,255,.04);
     }
     .bp-cite-tbl tr:last-child td { border-bottom: 0 }
-    .bp-cite-tbl td:first-child { color: var(--c-muted) }
+    .bp-cite-tbl td:first-child { color: var(--c-muted); white-space: nowrap }
     .bp-cite-tbl td.n {
       text-align: right; font-weight: 600; font-variant-numeric: tabular-nums;
-      color: var(--c-gold); width: 26%;
+      color: var(--c-gold); width: 24%;
     }
     .bp-cite-tbl td.n.dim { color: var(--c-text); opacity: .62 }
 
@@ -172,6 +172,7 @@
       margin-top: .7rem; font-size: .64rem; line-height: 1.5;
       color: var(--c-muted);
     }
+    .bp-cite-note.big { font-size: .78rem; color: var(--c-text) }
     @media (max-width: 560px) {
       .bp-cite-y { font-size: .48rem }
       .bp-cite-v { font-size: .5rem }
@@ -308,14 +309,15 @@
               <thead>
                 <tr>
                   <th></th>
-                  <th data-en="All" data-ua="Усього">All</th>
-                  <th data-en="Since 2021" data-ua="З 2021">Since 2021</th>
+                  <th data-en="My articles" data-ua="Мої статті">My articles</th>
+                  <th data-en="Whole profile" data-ua="Увесь профіль">Whole profile</th>
+                  <th data-en="Profile since 2021" data-ua="Профіль з 2021">Profile since 2021</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td data-en="Citations" data-ua="Цитувань">Citations</td><td class="n">227</td><td class="n dim">147</td></tr>
-                <tr><td>h-index</td><td class="n">7</td><td class="n dim">5</td></tr>
-                <tr><td>i10-index</td><td class="n">5</td><td class="n dim">3</td></tr>
+                <tr><td data-en="Citations" data-ua="Цитувань">Citations</td><td class="n">28</td><td class="n">227</td><td class="n dim">147</td></tr>
+                <tr><td>h-index</td><td class="n">3</td><td class="n">7</td><td class="n dim">5</td></tr>
+                <tr><td>i10-index</td><td class="n">0</td><td class="n">5</td><td class="n dim">3</td></tr>
               </tbody>
             </table>
 
@@ -388,9 +390,17 @@
             <span class="bp-cite-y">2025</span>
             <span class="bp-cite-y">2026</span>
             </div>
-            <p class="bp-cite-note" data-en="Citations per year, 2014&ndash;2026. 2026 is a partial year (hatched)."
-               data-ua="Цитування за роками, 2014&ndash;2026. 2026 — неповний рік (штрихування).">
-              Citations per year, 2014&ndash;2026. 2026 is a partial year (hatched).
+            <p class="bp-cite-note big" data-en="<strong>28</strong> is how many times other works have cited my own articles."
+               data-ua="<strong>28</strong> — стільки разів процитували мої власні статті.">
+              <strong>28</strong> is how many times other works have cited my own articles.
+            </p>
+            <p class="bp-cite-note big" data-en="<strong>227</strong> is the total for my whole Google Scholar profile: citations of my 21 publications (28) and of 36 works by other authors that cite or mention me (199)."
+               data-ua="<strong>227</strong> — цитування моїх статей і робіт, що на мене посилаються: 21 моя публікація (28 цитувань) і 36 робіт інших авторів, які цитують або згадують мене (199 цитувань).">
+              <strong>227</strong> is the total for my whole Google Scholar profile: citations of my 21 publications (28) and of 36 works by other authors that cite or mention me (199).
+            </p>
+            <p class="bp-cite-note" data-en="The chart covers the whole profile by year; 10 of the 227 citations have no known year. 2026 is a partial year (hatched)."
+               data-ua="На графіку — цитування всього профілю за роками; для 10 із 227 рік невідомий. 2026 — неповний рік (штрихування).">
+              The chart covers the whole profile by year; 10 of the 227 citations have no known year. 2026 is a partial year (hatched).
             </p>
           </div>
           </div><!-- /bp-hero-side -->
